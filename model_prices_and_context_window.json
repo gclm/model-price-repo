@@ -124,6 +124,36 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "ZHIPU/GLM-5.2": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true
+  },
+  "ZHIPU/GLM-5.3": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "max_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true
+  },
   "chatgpt-image-latest": {
     "cache_read_input_token_cost": 1.25e-06,
     "input_cost_per_token": 5e-06,
@@ -2421,6 +2451,21 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "kimi/kimi-k3": {
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "max_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.5e-05,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "lyria-3-clip-preview": {
     "litellm_provider": "google",
     "max_input_tokens": 131072,
@@ -2723,6 +2768,18 @@
     "supports_system_messages": true,
     "supports_tool_choice": true
   },
+  "qwen-flash-character": {
+    "cache_read_input_token_cost": 1e-08,
+    "input_cost_per_token": 5e-08,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 32768,
+    "max_output_tokens": 32768,
+    "max_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 4e-07,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
+  },
   "qwen-max": {
     "cache_read_input_token_cost": 3.2e-07,
     "input_cost_per_token": 1.6e-06,
@@ -2736,6 +2793,26 @@
     "supports_prompt_caching": true,
     "supports_system_messages": true,
     "supports_tool_choice": true
+  },
+  "qwen-mt-flash": {
+    "input_cost_per_token": 1.6e-07,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 16384,
+    "max_output_tokens": 8192,
+    "max_tokens": 8192,
+    "mode": "chat",
+    "output_cost_per_token": 4.9e-07,
+    "supports_system_messages": true
+  },
+  "qwen-mt-lite": {
+    "input_cost_per_token": 1.2e-07,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 16384,
+    "max_output_tokens": 8192,
+    "max_tokens": 8192,
+    "mode": "chat",
+    "output_cost_per_token": 3.6e-07,
+    "supports_system_messages": true
   },
   "qwen-mt-plus": {
     "input_cost_per_token": 2.46e-06,
@@ -2762,6 +2839,18 @@
     "supports_reasoning": true,
     "supports_system_messages": true,
     "supports_tool_choice": true
+  },
+  "qwen-plus-character": {
+    "cache_read_input_token_cost": 1e-07,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "alibaba",
+    "max_input_tokens": 131072,
+    "max_output_tokens": 32768,
+    "max_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 1.4e-06,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true
   },
   "qwen-plus-character-ja": {
     "cache_read_input_token_cost": 1e-07,
@@ -3176,6 +3265,22 @@
     "max_tokens": 256000,
     "mode": "chat",
     "output_cost_per_token": 1.21052e-06,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "step-5": {
+    "cache_read_input_token_cost": 1.0504e-07,
+    "input_cost_per_token": 1.05043e-06,
+    "litellm_provider": "stepfun",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 3.00124e-06,
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
