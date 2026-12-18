@@ -120,7 +120,6 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -136,7 +135,6 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -1133,6 +1131,23 @@
     "max_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 2.5e-06,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "gemini-helium": {
+    "cache_read_input_token_cost": 7.5e-08,
+    "input_cost_per_token": 1.5e-06,
+    "litellm_provider": "google",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "max_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 7.5e-06,
     "supports_function_calling": true,
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
@@ -2756,7 +2771,6 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -2772,7 +2786,6 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -3433,6 +3446,20 @@
     "max_output_tokens": 0,
     "max_tokens": 0,
     "mode": "chat"
+  },
+  "stepaudio-3-chat": {
+    "cache_read_input_token_cost": 1.0427e-07,
+    "input_cost_per_token": 4.022e-07,
+    "litellm_provider": "stepfun",
+    "max_input_tokens": 0,
+    "max_output_tokens": 0,
+    "max_tokens": 0,
+    "mode": "chat",
+    "output_cost_per_token": 3.2772e-06,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true
   },
   "text-embedding-3-large": {
     "input_cost_per_token": 1.3e-07,
